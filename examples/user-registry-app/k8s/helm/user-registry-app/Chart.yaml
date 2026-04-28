@@ -1,0 +1,6 @@
+apiVersion: v2
+name: user-registry-app
+description: Helm chart for the application part of lab 6
+type: application
+version: 0.1.0
+appVersion: "1.0.0"

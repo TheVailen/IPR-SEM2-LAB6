@@ -1,0 +1,7 @@
+namespaceOverride: user-registry-data
+
+postgres:
+  password: prodpassword
+
+persistence:
+  size: 2Gi

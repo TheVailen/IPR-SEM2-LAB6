@@ -1,0 +1,7 @@
+namespaceOverride: user-registry-prod
+
+backend:
+  replicas: 2
+
+app:
+  databaseUrl: postgres://app_user:prodpassword@postgres-0.postgres.user-registry-data.svc.cluster.local:5432/support_bot?sslmode=disable

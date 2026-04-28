@@ -1,0 +1,10 @@
+namespaceOverride: user-registry-demo
+
+frontend:
+  service:
+    type: NodePort
+    port: 80
+    nodePort: 30080
+
+app:
+  databaseUrl: postgres://app_user:devpassword@postgres-0.postgres:5432/support_bot?sslmode=disable

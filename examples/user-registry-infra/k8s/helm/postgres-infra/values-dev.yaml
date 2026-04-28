@@ -1,0 +1,7 @@
+namespaceOverride: user-registry-demo
+
+postgres:
+  password: devpassword
+
+persistence:
+  size: 1Gi

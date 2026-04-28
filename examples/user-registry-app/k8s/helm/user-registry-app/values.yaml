@@ -1,0 +1,37 @@
+namespaceOverride: ""
+
+backend:
+  image:
+    repository: user-registry-backend
+    tag: "1.0"
+    pullPolicy: IfNotPresent
+  replicas: 1
+  port: 8080
+  resources:
+    requests:
+      cpu: 100m
+      memory: 128Mi
+    limits:
+      cpu: 250m
+      memory: 256Mi
+
+frontend:
+  image:
+    repository: user-registry-frontend
+    tag: "1.0"
+    pullPolicy: IfNotPresent
+  replicas: 1
+  service:
+    type: ClusterIP
+    port: 80
+    nodePort:
+  resources:
+    requests:
+      cpu: 50m
+      memory: 64Mi
+    limits:
+      cpu: 150m
+      memory: 128Mi
+
+app:
+  databaseUrl: postgres://app_user:devpassword@postgres-0.postgres:5432/support_bot?sslmode=disable

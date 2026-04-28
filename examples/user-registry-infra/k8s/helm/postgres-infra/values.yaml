@@ -1,0 +1,16 @@
+namespaceOverride: ""
+
+image:
+  repository: postgres
+  tag: "15-alpine"
+  pullPolicy: IfNotPresent
+
+postgres:
+  db: support_bot
+  user: app_user
+  password: devpassword
+
+persistence:
+  size: 1Gi
+  accessModes:
+    - ReadWriteOnce
